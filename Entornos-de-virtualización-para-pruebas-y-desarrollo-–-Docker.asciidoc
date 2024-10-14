@@ -2,6 +2,10 @@ image::https://aulasoftwarelibre.github.io/taller-de-pas/Sesion-1/images/horizon
 
 ## ¿Qué es https://www.docker.com/[Docker]?
 
-Es una plataforma de **software** que le permite crear, probar e implementar aplicaciones rápidamente. Docker empaqueta software en unidades estandarizadas llamadas **https://www.docker.com/resources/what-container/[contenedores]** que incluyen todo lo necesario para que el software se ejecute, incluidas bibliotecas, herramientas de sistema, código y tiempo de ejecución. Con Docker, puede **implementar y ajustar la escala** de aplicaciones rápidamente en cualquier entorno con la certeza de saber que su código se ejecutará
+* Es una plataforma de **software** que le permite crear, probar e implementar aplicaciones rápidamente. Docker empaqueta software en unidades estandarizadas llamadas **https://www.docker.com/resources/what-container/[contenedores]** que incluyen todo lo necesario para que el software se inicie, incluidas bibliotecas, herramientas de sistema, código y tiempo de ejecución. Con Docker, puede **implementar y ajustar la escala** de aplicaciones rápidamente en cualquier entorno con la certeza de saber que su código se ejecutará
 
 ## ¿Qué es un contenedor?
+* Es una unidad estándar de software que empaqueta el código y todas sus dependencias para que la aplicación se ejecute de manera rápida y confiable de un entorno informático a otro. 
+* Una imagen de contenedor Docker es un paquete de software ejecutable, independiente y liviano que incluye todo lo necesario para ejecutar una aplicación.
+
+Contenedores Docker que se ejecutan en Docker Engine:
