@@ -1,4 +1,4 @@
-
+image::https://aulasoftwarelibre.github.io/taller-de-pas/Sesion-1/images/horizontal-logo-monochromatic-white.png[Docker]
 
 ## ¿Qué es Docker?
 
