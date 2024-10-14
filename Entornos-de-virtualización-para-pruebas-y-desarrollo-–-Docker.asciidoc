@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/4b034d8f-709c-412b-8c67-dfd2dc36fe81)
+
 
 ## ¿Qué es Docker?
 
