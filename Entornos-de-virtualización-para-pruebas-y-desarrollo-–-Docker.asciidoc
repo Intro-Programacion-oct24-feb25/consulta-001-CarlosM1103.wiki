@@ -39,3 +39,9 @@ image::https://www.docker.com/wp-content/uploads/2021/11/Docker-Website-2018-Dia
 
 * **Seguridad:** Docker se ejecuta en el sistema operativo del host. Esto significa que cualquier software malicioso oculto en los contenedores puede llegar a la máquina anfitriona.
 
+## **Límites para el uso de Docker**
+
+Docker, por sí solo, puede gestionar contenedores individuales. Si comienza a utilizar cada vez más contenedores y aplicaciones que se alojan en ellos con cientos de elementos, se dificultará su gestión y organización. En algún momento, deberá cambiar el enfoque y agrupar los contenedores para prestar los servicios, como las redes, la seguridad y la telemetría, entre otros, en todos los contenedores. Allí entra en juego Kubernetes.
+
+# **Conclusión:**
+En conclusión, podemos decir que Docker es un sistema operativo para contenedores, que es similar a una máquina virtual que virtualiza el hardware del servidor, los contenedores se encargan de virtualizar el sistema operativo de un servidor.
