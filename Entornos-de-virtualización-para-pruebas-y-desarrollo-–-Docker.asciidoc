@@ -19,6 +19,22 @@ image::https://www.docker.com/wp-content/uploads/2021/11/Docker-Website-2018-Dia
 
 . **Seguro:** las aplicaciones son más seguras en contenedores y Docker proporciona las capacidades de aislamiento predeterminadas más sólidas de la industria.
 
-## Ventaja de usar Docker
+## Ventajas y desventajas de usar Docker
+
+*Ventajas:*
 
 * Permite que tanto una aplicación o un servicio funcione sin problemas en diferentes sistemas como VPS o máquinas, ya que es una herramienta que descarta muchas tareas de configuración complejas y hace que el desarrollo sea sencillo y eficiente.
+
+* **Portabilidad:** el principal atractivo de Docker es su portabilidad. Permite a los usuarios hacer o instalar una aplicación compleja en una máquina y estar seguros de que funcionará en ella. Los contenedores Docker incluyen todo lo que necesita una aplicación sin apenas intervención del usuario.
+
+* **Automatización:** con la ayuda de las tareas cron y los contenedores Docker, los usuarios pueden automatizar su trabajo fácilmente. La automatización ayuda a los desarrolladores a evitar tareas tediosas y repetitivas, así como a ahorrar tiempo.
+
+* **Comunidad:** Docker tiene un canal de Slack dedicado, un foro de la comunidad y miles de colaboradores en sitios web para desarrolladores como StackOverflow. Además, hay más de 9 millones de imágenes de contenedores alojadas en Docker Hub.
+
+**Desventajas:**
+
+* **Velocidad:** aunque ejecutar una aplicación a través de un contenedor Docker es más rápido que hacerlo en una máquina virtual, sigue siendo considerablemente más lento que ejecutar aplicaciones de forma nativa en un servidor físico.
+
+* **Facilidad de uso:** Docker no está pensado para ejecutar aplicaciones que requieran una interfaz gráfica de usuario (GUI). Esto significa que los usuarios deben estar familiarizados con la línea de comandos y realizar todas las acciones allí. La pronunciada curva de aprendizaje, las advertencias específicas del sistema operativo y las frecuentes actualizaciones hacen que dominar Docker sea todo un reto. Incluso si crees que conoces Docker a la perfección, todavía hay que tener en cuenta la orquestación, lo que añade otro nivel de complejidad.
+
+* **Seguridad:** Docker se ejecuta en el sistema operativo del host. Esto significa que cualquier software malicioso oculto en los contenedores puede llegar a la máquina anfitriona.
