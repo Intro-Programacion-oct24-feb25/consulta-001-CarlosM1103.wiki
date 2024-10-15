@@ -38,3 +38,4 @@ image::https://www.docker.com/wp-content/uploads/2021/11/Docker-Website-2018-Dia
 * **Facilidad de uso:** Docker no está pensado para ejecutar aplicaciones que requieran una interfaz gráfica de usuario (GUI). Esto significa que los usuarios deben estar familiarizados con la línea de comandos y realizar todas las acciones allí. La pronunciada curva de aprendizaje, las advertencias específicas del sistema operativo y las frecuentes actualizaciones hacen que dominar Docker sea todo un reto. Incluso si crees que conoces Docker a la perfección, todavía hay que tener en cuenta la orquestación, lo que añade otro nivel de complejidad.
 
 * **Seguridad:** Docker se ejecuta en el sistema operativo del host. Esto significa que cualquier software malicioso oculto en los contenedores puede llegar a la máquina anfitriona.
+
