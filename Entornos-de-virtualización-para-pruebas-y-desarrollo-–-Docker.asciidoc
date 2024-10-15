@@ -4,8 +4,21 @@ image::https://aulasoftwarelibre.github.io/taller-de-pas/Sesion-1/images/horizon
 
 * Es una plataforma de **software** que le permite crear, probar e implementar aplicaciones rápidamente. Docker empaqueta software en unidades estandarizadas llamadas **https://www.docker.com/resources/what-container/[contenedores]** que incluyen todo lo necesario para que el software se inicie, incluidas bibliotecas, herramientas de sistema, código y tiempo de ejecución. Con Docker, puede **implementar y ajustar la escala** de aplicaciones rápidamente en cualquier entorno con la certeza de saber que su código se ejecutará
 
-## ¿Qué es un contenedor?
+### ¿Qué es un contenedor?
 * Es una unidad estándar de software que empaqueta el código y todas sus dependencias para que la aplicación se ejecute de manera rápida y confiable de un entorno informático a otro. 
 * Una imagen de contenedor Docker es un paquete de software ejecutable, independiente y liviano que incluye todo lo necesario para ejecutar una aplicación.
 
-Contenedores Docker que se ejecutan en Docker Engine:
+### Los contenedores Docker están en todas partes: Linux, Windows, centro de datos, nube, sin servidor, etc.
+image::https://www.docker.com/wp-content/uploads/2021/11/Docker-Website-2018-Diagrams-071918-V5_26_Docker-today.png[Contenedor en todas partes]
+
+### Contenedores Docker que se ejecutan en Docker Engine:
+
+. **Estándar:** Docker creó el estándar de la industria para contenedores, para que pudieran ser portátiles en cualquier lugar.
+
+. **Ligero:** los contenedores comparten el núcleo del sistema operativo de la máquina y, por lo tanto, no requieren un sistema operativo por aplicación, lo que impulsa una mayor eficiencia del servidor y reduce los costos de servidor y licencias.
+
+. **Seguro:** las aplicaciones son más seguras en contenedores y Docker proporciona las capacidades de aislamiento predeterminadas más sólidas de la industria.
+
+## Ventaja de usar Docker
+
+* Permite que tanto una aplicación o un servicio funcione sin problemas en diferentes sistemas como VPS o máquinas, ya que es una herramienta que descarta muchas tareas de configuración complejas y hace que el desarrollo sea sencillo y eficiente.
