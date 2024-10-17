@@ -46,8 +46,12 @@ Docker, por sí solo, puede gestionar contenedores individuales. Si comienza a u
 # **Conclusión:**
 En conclusión, podemos decir que Docker es un sistema operativo para contenedores, que es similar a una máquina virtual que virtualiza el hardware del servidor, los contenedores se encargan de virtualizar el sistema operativo de un servidor.
 
-Bibliografía:
+# **Bibliografía:**
+
 https://www.docker.com/resources/what-container/
+
 https://www.hostinger.es/tutoriales/que-es-docker
+
 https://aws.amazon.com/es/docker/#:~:text=Docker%20le%20proporciona%20una%20manera,sistema%20operativo%20de%20un%20servidor.
+
 https://www.redhat.com/es/topics/containers/what-is-docker
